@@ -1,0 +1,18 @@
+### Machine Learning Fundamentals
+- A subset of AI that provides systems the ability to automatically learn and improve from experience.
+- Supervised Learning: Labeled data (Linear Regression, SVM).
+- Unsupervised Learning: Unlabeled data (K-Means, PCA).
+
+### Key Interview Questions
+1. **What is Overfitting?**
+   - When a model learns the detail and noise in the training data to the extent that it negatively impacts the performance on new data.
+2. **Explain the Bias-Variance Tradeoff.**
+   - Bias is error from erroneous assumptions. Variance is error from sensitivity to small fluctuations in the training set.
+3. **What is a Random Forest?**
+   - An ensemble learning method that operates by constructing a multitude of decision trees at training time.
+4. **Different types of Cross-Validation.**
+   - K-Fold, Leave-one-out, Stratified K-Fold.
+
+### Terminology
+- Gradient Descent: Optimization algorithm used to minimize functions.
+- Learning Rate: Hyperparameter that controls how much to change the model in response to the estimated error each time the weights are updated.

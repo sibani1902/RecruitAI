@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+twilio
+openai-whisper
+pydub
+rasa==3.6.20
+elevenlabs
+motor<3.4
+pymongo<4.7
+google-generativeai
+pinecone
+openai
+pypdf
+python-docx
+tiktoken
+fpdf2
+python-multipart

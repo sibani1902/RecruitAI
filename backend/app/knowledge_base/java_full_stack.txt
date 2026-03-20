@@ -1,0 +1,19 @@
+### Java Core Features
+- Platform independent (Write Once, Run Anywhere via JVM).
+- Strongly typed.
+- Multi-threaded and secure.
+
+### Key Interview Questions
+1. **JVM vs JRE vs JDK.**
+   - JVM: Executes bytecode. JRE: JVM + libraries. JDK: JRE + tools (compiler).
+2. **Abstract Class vs Interface.**
+   - Abstract class can have state and methods with implementation. Interface (pre-Java 8) only has method signatures.
+3. **Explain the 'static' keyword.**
+   - Used for memory management; belongs to the class rather than instances.
+4. **Checked vs Unchecked Exceptions.**
+   - Checked: Compile-time (IOException). Unchecked: Runtime (NullPointerException).
+
+### Spring Boot / Microservices
+- Dependency Injection (DI) and Inversion of Control (IoC).
+- Auto-configuration.
+- Service discovery and API Gateway patterns.

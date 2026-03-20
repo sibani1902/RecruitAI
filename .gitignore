@@ -1,0 +1,10 @@
+﻿venv/
+rasa_venv/
+node_modules/
+__pycache__/
+*.pyc
+.env
+models/
+*.tar.gz
+*.zip
+temp_audio/

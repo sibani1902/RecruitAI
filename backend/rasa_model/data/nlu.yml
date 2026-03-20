@@ -1,0 +1,72 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hello
+    - hi
+    - hey
+    - hello there
+    - good morning
+    - good afternoon
+    - good evening
+
+- intent: confirm_availability
+  examples: |
+    - yes, I'm available
+    - yes
+    - I am available
+    - absolutely
+    - sure
+    - yes, I can talk
+
+- intent: provide_domain
+  examples: |
+    - I am a [software engineer](domain)
+    - I work in [data science](domain)
+    - I am a [Python developer](domain)
+    - My domain is [React frontend](domain)
+    - [Human resources](domain)
+    - I'm specialized in [backend development](domain)
+    - [Java fullstack](domain)
+    - [Project management](domain)
+
+- intent: provide_experience
+  examples: |
+    - I have [5](years) years of experience
+    - I've been working for [3](years) years
+    - [2](years) years
+    - I have [four](years) years of experience in software development
+    - [10](years) years of experience in data science
+
+- intent: provide_skills
+  examples: |
+    - I know [Python](skill), [React](skill), and [AWS](skill)
+    - My skills are [Java](skill) and [Spring Boot](skill)
+    - I am proficient in [machine learning](skill) and [NLP](skill)
+    - [JavaScript](skill), [HTML](skill), [CSS](skill)
+    - I have experience with [Docker](skill) and [Kubernetes](skill)
+
+- intent: confirm_interview_slot
+  examples: |
+    - [tomorrow at 10 AM](time)
+    - [Monday](time) works for me
+    - I am free on [Friday at 2 PM](time)
+    - How about [next week Tuesday](time)?
+    - [Wednesday morning](time)
+
+- intent: deny
+  examples: |
+    - no
+    - I am not interested
+    - no thanks
+    - I'm not looking for a job right now
+    - not right now
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you
+    - catch you later
+    - have a good day

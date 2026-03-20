@@ -1,0 +1,36 @@
+[
+  {
+    "tag_name": "entity",
+    "ids_to_tags": {
+      "1": "B-skill",
+      "2": "I-skill",
+      "3": "L-skill",
+      "4": "U-skill",
+      "5": "B-time",
+      "6": "I-time",
+      "7": "L-time",
+      "8": "U-time",
+      "9": "B-years",
+      "10": "I-years",
+      "11": "L-years",
+      "12": "U-years",
+      "0": "O"
+    },
+    "tags_to_ids": {
+      "B-skill": 1,
+      "I-skill": 2,
+      "L-skill": 3,
+      "U-skill": 4,
+      "B-time": 5,
+      "I-time": 6,
+      "L-time": 7,
+      "U-time": 8,
+      "B-years": 9,
+      "I-years": 10,
+      "L-years": 11,
+      "U-years": 12,
+      "O": 0
+    },
+    "num_tags": 13
+  }
+]

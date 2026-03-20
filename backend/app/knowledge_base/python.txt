@@ -1,0 +1,20 @@
+### Python Core Concepts
+- Interpreted, high-level, general-purpose programming language.
+- Emphasizes code readability with its significant indentations.
+- Supports multiple programming paradigms (Object-oriented, imperative, functional).
+
+### Key Interview Questions
+1. **What is the difference between list and tuple?**
+   - Lists are mutable (can be changed), while tuples are immutable (cannot be changed).
+   - Lists generally have more memory overhead than tuples.
+2. **Explain GIL (Global Interpreter Lock).**
+   - It's a mutex that allows only one thread to execute in the Python interpreter at once, even on multi-core chips.
+3. **What are Decorators?**
+   - A way to modify the behavior of a function or class without changing its source code.
+4. **How is memory managed in Python?**
+   - Handled by the Python Memory Manager via private heap space. Garbage collection uses reference counting.
+
+### Best Practices
+- Follow PEP 8 for style.
+- Use list comprehensions for concise transformations.
+- Always use virtual environments for isolation.

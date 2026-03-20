@@ -1,0 +1,18 @@
+### Data Science Process
+- Data Collection -> Cleaning -> EDA -> Modeling -> Deployment.
+- Tools: Pandas, NumPy, Scikit-learn, TensorFlow, PyTorch.
+
+### Key Interview Questions
+1. **What is p-value?**
+   - The probability of obtaining results at least as extreme as the observed results, assuming the null hypothesis is correct.
+2. **Explain Central Limit Theorem.**
+   - The sampling distribution of the mean of any independent, random variable will be normal if the sample size is large enough.
+3. **Missing Value Treatment.**
+   - Mean/Median imputation, deletion, or predictive modeling.
+4. **Precision vs Recall.**
+   - Precision: TP / (TP + FP). Recall: TP / (TP + FN).
+
+### Evaluation Metrics
+- R-squared for regression.
+- F1-Score for classification.
+- AUC-ROC curve for model comparison.

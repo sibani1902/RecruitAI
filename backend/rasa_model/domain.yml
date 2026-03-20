@@ -1,0 +1,68 @@
+version: "3.1"
+
+intents:
+  - greet
+  - confirm_availability
+  - provide_domain
+  - provide_experience
+  - provide_skills
+  - confirm_interview_slot
+  - deny
+  - goodbye
+
+entities:
+  - years
+  - skill
+  - time
+  - domain
+
+slots:
+  years_of_experience:
+    type: text
+    mappings:
+    - type: from_entity
+      entity: years
+  candidate_domain:
+    type: text
+    mappings:
+    - type: from_entity
+      entity: domain
+  extracted_skills:
+    type: text
+    mappings:
+    - type: from_entity
+      entity: skill
+  interview_time:
+    type: text
+    mappings:
+    - type: from_entity
+      entity: time
+
+responses:
+  utter_greet:
+  - text: "Hello! This is the AI recruiting assistant. Are you still available to discuss the role today?"
+
+  utter_ask_domain:
+  - text: "Great! To start, could you please tell me your primary domain or the role you are applying for?"
+  
+  utter_ask_experience:
+  - text: "Got it. And how many years of experience do you have in that field?"
+
+  utter_ask_skills:
+  - text: "Thanks. Can you also briefly describe your top technical skills?"
+
+  utter_ask_interview_slot:
+  - text: "Excellent. Finally, when would be a good time to schedule a follow-up interview?"
+
+  utter_confirm_interview:
+  - text: "Perfect, I have noted that down. We will send you an invite shortly. Thank you for your time!"
+
+  utter_goodbye:
+  - text: "Thank you for your time. Have a great day!"
+
+  utter_default:
+  - text: "I'm sorry, I didn't quite catch that. Could you please repeat?"
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

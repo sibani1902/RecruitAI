@@ -1,0 +1,37 @@
+version: "3.1"
+
+stories:
+- story: successful screening path
+  steps:
+  - intent: confirm_availability
+  - action: utter_ask_domain
+  - intent: provide_domain
+  - action: utter_ask_experience
+  - intent: provide_experience
+  - action: utter_ask_skills
+  - intent: provide_skills
+  - action: utter_ask_interview_slot
+  - intent: confirm_interview_slot
+  - action: utter_confirm_interview
+  - intent: goodbye
+  - action: utter_goodbye
+
+- story: explicit greet then successful screening
+  steps:
+  - intent: greet
+  - action: utter_ask_experience
+  - intent: provide_experience
+  - action: utter_ask_skills
+  - intent: provide_skills
+  - action: utter_ask_interview_slot
+  - intent: confirm_interview_slot
+  - action: utter_confirm_interview
+  - intent: goodbye
+  - action: utter_goodbye
+
+- story: candidate not available or denied
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: deny
+  - action: utter_goodbye

@@ -1,0 +1,19 @@
+### Web Development Core
+- Frontend: HTML, CSS, JavaScript (React, Vue, Angular).
+- Backend: Node.js, Python (Django/Flask), Ruby on Rails.
+- Full Stack: Ability to work on both client and server sides.
+
+### Key Interview Questions
+1. **What is the DOM?**
+   - Document Object Model; an interface that allows programs to change the document structure, style, and content.
+2. **Explain Box Model in CSS.**
+   - Content, Padding, Border, and Margin.
+3. **What is 'hoisting' in JavaScript?**
+   - JS engine's behavior of moving variable and function declarations to the top of their scope before execution.
+4. **REST vs GraphQL.**
+   - REST uses multiple endpoints for data. GraphQL uses a single endpoint and allows clients to request specific data.
+
+### Performance & Security
+- CDN (Content Delivery Network) usage.
+- HTTPS and SSL/TLS.
+- XSS and CSRF protection.

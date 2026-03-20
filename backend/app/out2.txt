@@ -1,0 +1,52 @@
+﻿python.exe : E:\Customer 
+AI Voice Calling for 
+Recruitment using NLP\recru
+itment-ai-caller\backend\ve
+nv\lib\site-packages\pydub\
+utils.py:170: 
+RuntimeWarning: Couldn't 
+find ffmpeg or avconv - 
+defaulting to ffmpeg, but 
+may not work
+At line:1 char:1
++ & "E:\Customer AI Voice 
+Calling for Recruitment 
+using NLP\recruitment ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: (E:\  
+  Customer AI ...ut may    
+ not work:String) [], R    
+emoteException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+  warn("Couldn't find 
+ffmpeg or avconv - 
+defaulting to ffmpeg, but 
+may not work", 
+RuntimeWarning)
+INFO:     Started server 
+process [33596]
+INFO:     Waiting for 
+application startup.
+INFO:     Application 
+startup complete.
+ERROR:    [Errno 10048] 
+error while attempting to 
+bind on address 
+('127.0.0.1', 8000): only 
+one usage of each socket 
+address (protocol/network 
+address/port) is normally 
+permitted
+INFO:     Waiting for 
+application shutdown.
+INFO:     Application 
+shutdown complete.
+Loading Whisper model...
+Whisper model loaded successfully.
+Connected to MongoDB at mongodb://localhost:27017, DB: recruitment_ai
+Closed MongoDB connection
